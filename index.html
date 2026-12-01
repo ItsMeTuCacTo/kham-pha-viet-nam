@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khám phá Việt Nam</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #243447;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #145da0;
+            color: white;
+            padding: 35px 20px;
+            text-align: center;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        article {
+            flex: 1 1 250px;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px #00000012;
+        }
+
+        article img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        article h3,
+        article p {
+            margin: 12px 16px;
+        }
+
+        a {
+            color: #145da0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #16324f;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Khám phá vẻ đẹp Việt Nam</h1>
+        <p>Những điểm đến tuyệt đẹp dành cho chuyến đi tiếp theo của bạn.</p>
+    </header>
+
+    <main>
+        <section id="destinations">
+            <h2>Ba điểm đến nổi bật</h2>
+
+            <div class="cards">
+                <article>
+                    <img
+                        src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=800&q=80"
+                        alt="Phong cảnh du lịch Việt Nam">
+                    <h3>Vịnh Hạ Long</h3>
+                    <p>Nổi bật với cảnh quan biển và những hòn đảo đá vôi.</p>
+                </article>
+
+                <article>
+                    <img
+                        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80"
+                        alt="Phong cảnh thiên nhiên">
+                    <h3>Thiên nhiên</h3>
+                    <p>Khám phá núi rừng và những cảnh quan xanh mát.</p>
+                </article>
+
+                <article>
+                    <img
+                        src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80"
+                        alt="Cảnh quan thành phố">
+                    <h3>Thành phố</h3>
+                    <p>Trải nghiệm cuộc sống sôi động và văn hóa địa phương.</p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Danh sách trải nghiệm</h2>
+            <ul>
+                <li>Thưởng thức các món ăn truyền thống.</li>
+                <li>Tham quan những địa danh nổi tiếng.</li>
+                <li>Chụp ảnh và khám phá văn hóa địa phương.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Tìm hiểu thêm</h2>
+            <p>
+                Bạn có thể tìm hiểu thêm về đất nước Việt Nam tại
+                <a href="https://vi.wikipedia.org/wiki/Vi%E1%BB%87t_Nam"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Wikipedia
+                </a>.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Trang web giới thiệu Việt Nam | 2026</p>
+    </footer>
+</body>
+</html>
